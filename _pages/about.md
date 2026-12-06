@@ -18,7 +18,7 @@ I am passionate about robotics, particularly in areas such as **robotic manipula
 </blockquote> -->
 
 ## About me
-I am currently a PhD student at <span style="color:blue">*Hong Kong Polytechnic University*</span>, where I was advised by [Prof. David Navarro](https://www.polyu.edu.hk/me/people/academic-teaching-staff/david-navarro-alarcon-prof/) in the [Robotics and Machine Intelligence Lab (ROMI Lab)](https://www.romi-lab.org/).
+I am currently a PhD student at <span style="color:blue">*Hong Kong Polytechnic University*</span>, advised by [Prof. David Navarro](https://www.polyu.edu.hk/me/people/academic-teaching-staff/david-navarro-alarcon-prof/) at the [Robotics and Machine Intelligence Lab (ROMI Lab)](https://www.romi-lab.org/). I am working on robotic manipulation, with a particular focus on mobile manipulation.
 
 I earned my Master’s degree in Robotics at the <span style="color:blue">*University of Michigan-Ann Arbor*</span>, where I was advised by [Prof. Uduak Inyang-Udoh](https://me.engin.umich.edu/people/faculty/uduak-inyang-udoh/) in the [Autonomous & Intelligent Systems Lab (AI-Sys Lab)](https://aisys.engin.umich.edu/). My work primarily focuses on applying **data-driven methods** to solve **optimal control problems**, with a particular focus on indirect method. 
 
