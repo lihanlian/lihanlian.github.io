@@ -10,18 +10,16 @@ redirect_from:
 I am a robotics enthusiast with a deep admiration for the pioneers of modern control theory, including <span style="color:blue; font-style: italic">Lev Pontryagin</span>, 
 <span style="color:blue; font-style: italic">Richard Bellman</span>, and <span style="color:blue; font-style: italic">Rudolf Kalman</span>.
 
-I am passionate about robotics, particularly in areas such as **robotic manipulation**, **legged locomotion**, and **autonomous driving**. My research interests include, but are not limited to, **optimal control**, **reinforcement learning**, **visual servoing** and **imitation learning**.
+I am passionate about robotics, particularly in areas such as **robotic manipulation**, **legged locomotion**, and **autonomous driving**. My research interests include, but are not limited to, **optimal control**, **visual servoing**, **reinforcement learning**, and **imitation learning**.
 
-I am looking for *Ph.D.* opportunities starting in *Fall 2026*.
-
-<blockquote class="quote">
+<!-- <blockquote class="quote">
   <p>To take risks and make mistakes.</p>
   <footer>&#8211; <i class="fab fa-youtube"></i> <a href="https://www.youtube.com/watch?v=myC0TGPPYiA" target="_blank">Michigan Engineering: Pursue Bold Ideas </a> </footer>
-</blockquote>
+</blockquote> -->
 
 ## About me
+I am currently a PhD student at <span style="color:blue">*Hong Kong Polytechnic University*</span>, where I was advised by [Prof. David Navarro](https://www.polyu.edu.hk/me/people/academic-teaching-staff/david-navarro-alarcon-prof/) in the [Robotics and Machine Intelligence Lab (ROMI Lab)](https://www.romi-lab.org/).
 
-<!-- I am currently a research assistant at <span style="color:blue">*Shanghai Jiao Tong University*</span>, supervised by [Prof. Wenzhao Lian](https://lianwenzhao.github.io/) ([连文昭](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/lianwenzhao)).  -->
 I earned my Master’s degree in Robotics at the <span style="color:blue">*University of Michigan-Ann Arbor*</span>, where I was advised by [Prof. Uduak Inyang-Udoh](https://me.engin.umich.edu/people/faculty/uduak-inyang-udoh/) in the [Autonomous & Intelligent Systems Lab (AI-Sys Lab)](https://aisys.engin.umich.edu/). My work primarily focuses on applying **data-driven methods** to solve **optimal control problems**, with a particular focus on indirect method. 
 
 Prior to that, I obtained a Bachelor's degree in Mechanical Engineering with a minor in Computer Science from the <span style="color:blue">*University of Michigan-Ann Arbor*</span>. During my undergraduate studies, I was advised by [Prof. Jingwen Hu](https://me.engin.umich.edu/people/faculty/jingwen-hu/) at the [University of Michigan Transportation Research Institute (UMTRI)](https://www.umtri.umich.edu/), where I worked on **parametric human modeling**, with a particular emphasis on thoracic spine modeling.
@@ -53,14 +51,23 @@ Prior to that, I obtained a Bachelor's degree in Mechanical Engineering with a m
 </div>
 
 ## Education
+- **Hong Kong Polytechnic University**<br>
+  _PhD - Mechanical Engineering (Sept. 2026 - Present)_<br>
 
 - **University of Michigan - Ann Arbor**<br>
+  _M.S. - Robotics (Dec. 2024)_<br>
+
+- **University of Michigan - Ann Arbor**<br>
+  _B.S.E. - Mechanical Engineering, Minor - Computer Science (Apr. 2023)_<br>
+
+
+<!-- - **University of Michigan - Ann Arbor**<br>
   **_M.S. - Robotics (December, 2024)_** <br>
   **Key Courses:** <br> MECHENG 564 **Linear System Theory**, AEROSP 551 **Nonlinear System & Control**, <br> <i class="fa-brands fa-github"></i> [AEROSP 740 **Model Predictive Control**](https://github.com/lihanlian/simple-mpc-cbf), <i class="fa-brands fa-github"></i> [MECHENG 599-004 **Data Driven Method for Control Systems**](https://github.com/lihanlian/trajectory-tracking-ilc), <i class="fa-brands fa-github"></i> [MECHENG 599-006 **Applied Optimal Control**](https://github.com/lihanlian/motion-planning-mpc), <br>IOE 512 **Dynamic Programming**, NAVARCH 583 **Adaptive Control** (Audit)
 
 - **University of Michigan - Ann Arbor**<br>
   **_B.S.E. - Mechanical Engineering, Minor - Computer Science (April, 2023)_** <br>
-  **Key Courses:**<br> MECHENG 461 **Automatic Control**, EECS 281 **Data Structures & Algorithms**, <br>EECS 445 **Intro to Machine Learning**, EECS 492 **Intro to Artificial Intelligence**
+  **Key Courses:**<br> MECHENG 461 **Automatic Control**, EECS 281 **Data Structures & Algorithms**, <br>EECS 445 **Intro to Machine Learning**, EECS 492 **Intro to Artificial Intelligence** -->
 
 <!-- This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the respository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. You can fork [this repository](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and markdown files, add your own PDFs and other content, and have your own site for free, with no ads! An older version of this template powers my own personal website at [stuartgeiger.com](http://stuartgeiger.com), which uses [this Github repository](https://github.com/staeiou/staeiou.github.io).
 
